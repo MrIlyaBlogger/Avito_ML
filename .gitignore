@@ -28,3 +28,7 @@ __pycache__/
 .ruff_cache/
 .tox/
 .nox/
+
+# Bootcamp data and local outputs
+/DS Bootcamp Classic ML + LLM 27w1/
+/artifacts/
