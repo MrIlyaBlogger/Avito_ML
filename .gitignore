@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+__pypackages__/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+
+# Local IDE and tool settings
+.idea/
+.vscode/
+.codex/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
